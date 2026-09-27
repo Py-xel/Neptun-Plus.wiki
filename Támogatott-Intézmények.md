@@ -13,7 +13,7 @@ A jelenleg támogatott felsőoktatási intézmények közül:
 - A külföldi intézmények a román **Oktatási és Kutatási Minisztérium** adatbázisából származnak, melyet [itt](https://www.edu.ro/universitati_particulare_acreditate) találsz.
 
 > [!NOTE]
-> Ha egy intézmény az új Neptun platformot használja, de nincs a támogatott intézmények listáján, jelezheted azt egy `issue`-n keresztül [itt]().
+> Ha egy intézmény az új Neptun platformot használja, de nincs a támogatott intézmények listáján, jelezheted azt egy `issue`-n keresztül [itt](https://github.com/Py-xel/Neptun-Plus/issues).
 
 ## Struktúra
 

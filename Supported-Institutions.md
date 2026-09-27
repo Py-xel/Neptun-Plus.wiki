@@ -13,7 +13,7 @@ Among the currently supported higher education institutions:
 - Foreign institutions come from the Romanian **Ministry of Education and Research** database, which you can find [here](https://www.edu.ro/universitati_particulare_acreditate).
 
 > [!NOTE]
-> If an institution uses the new Neptun platform but is not on the list of supported institutions, you can report it through an issue [here]().
+> If an institution uses the new Neptun platform but is not on the list of supported institutions, you can report it through an issue [here](https://github.com/Py-xel/Neptun-Plus/issues).
 
 ## Structure
 
