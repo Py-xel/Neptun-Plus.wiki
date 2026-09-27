@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="140" alt="Logo" src="">
+<img width="140" alt="Logo" src="assets/Neptun_Logo_Plus.png">
 
 # Neptun Plus Wiki
 
@@ -10,5 +10,5 @@
 
 > Welcome to the Neptun Plus Wiki!
 
-> [!INFO]
+> [!NOTE]
 > All documentation is available for both **hungarian** and **english**.
