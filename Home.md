@@ -4,7 +4,7 @@
 
 # Neptun Plus Wiki
 
-[![Revisions](https://img.shields.io/badge/Total_Revisions-3-00AB4A?style=flat)](https://github.com/Py-xel/doc-test/wiki/_history) ![Version](https://img.shields.io/badge/Version-1.0.0-0052AB?style=flat) ![Last Updated](https://img.shields.io/badge/Last_Updated-2026%2E09%2E27-AB9100?style=flat)
+[![Revisions](https://img.shields.io/badge/Total_Revisions-5-00AB4A?style=flat)](https://github.com/Py-xel/doc-test/wiki/_history) ![Version](https://img.shields.io/badge/Version-1.0.0-0052AB?style=flat) ![Last Updated](https://img.shields.io/badge/Last_Updated-2026%2E09%2E27-AB9100?style=flat)
 
 </div>
 
