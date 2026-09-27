@@ -1,5 +1,3 @@
-# Támogatott intézmények
-
 ## Intézmények
 
 A bővítmény jelenleg 65 felsőoktatási intézményt támogat, amelyek az új Neptun platformot használják.
@@ -14,7 +12,7 @@ A jelenleg támogatott felsőoktatási intézmények közül:
 - A magyarország által elismert intézmények a **Felsőoktatási Információs Rendszer** adatbázisából származnak, melyet [itt](https://firgraf.oh.gov.hu/tematikus-lista/magyar-felsooktatasi-intezmenyek) találsz.
 - A külföldi intézmények a román **Oktatási és Kutatási Minisztérium** adatbázisából származnak, melyet [itt](https://www.edu.ro/universitati_particulare_acreditate) találsz.
 
-> [!INFO]
+> [!NOTE]
 > Ha egy intézmény az új Neptun platformot használja, de nincs a támogatott intézmények listáján, jelezheted azt egy `issue`-n keresztül [itt]().
 
 ## Struktúra

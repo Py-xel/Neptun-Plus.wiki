@@ -1,150 +1,148 @@
-# Funkciók és beállítások
-
-> A **Neptun Plus** minden funkciójáról és beállításáról ezen az oldalon tudhatsz meg többet.
+> You can find out more about all the features and settings of **Neptun Plus** on this page.
 
 > [!TIP]
-> A bővítményen belül minden opció mellett található egy tippikon, amely röviden leírja a beállítás célját.
+> Within the extension, a tooltip icon appears next to each option and briefly explains the purpose of the setting.
 
-## Állapotjelző
+## Status indicator
 
-Ha a bővítmény sikeresen telepítve lett, és egy támogatott egyetem Neptun felületén vagyunk, akkor a bejelentkezési oldalon megjelenik egy **állapotjelző**.
+Once the extension has been successfully installed and we are on a supported university's Neptun platform, a **status indicator** appears on the login page.
 
-![StatusIndicator](assets/docs_status_indicator.png)
+![StatusIndicator](assets/docs_status_indicator_en.png)
 
-A bejelentkezés után ez az **állapotjelző** a jobb felső sarokba kerül, a profil mellé.
+After logging in, this **status indicator** moves to the upper-right corner next to the profile.
 
-## Kezelőfelület
+## Interface
 
-A kezelőfelületi beállítások főként a Neptun felületén lévő felhasználói élmény javítására szolgálnak.
+The interface settings are primarily designed to improve the user experience on the Neptun interface.
 
-![Interface](assets/docs_popup_interface.png)
+![Interface](assets/docs_popup_interface_en.png)
 
-### Szalagcím értesítések elrejtése
+### Hide banner notifications
 
-A szalagcím értesítések a felület legfelső részén jelennek meg, hogy fontos teendőkről tájékoztassák a felhasználót.
+Banner notifications appear at the top of the interface to inform users about important tasks.
 
-Ez a beállítás ezeket az értesítéseket rejti el.
+This setting hides those notifications.
 
-### Üzenet értesítések elrejtése
+### Hide message notifications
 
-A Neptun felületén lévő üzenet értesítések, három különböző helyen jelennek meg.
+Message notifications on Neptun appear in three different places.
 
-- A jobb felső sarokban, közvetlenül a profil név mellett.
-- A profilból nyíló ablakban.
-- A főoldalon az `Üzenetek` kártyán.
+- In the upper-right corner, next to the profile name.
+- In the dropdown window from the profile.
+- On the home page, on the `Messages` card.
 
-Ez a beállítás ezeket az üzenetértesítéseket rejti el.
+This setting hides those message notifications.
 
-### Összes listaelem megjelenítése
+### Show all items in lists
 
-A Neptun felületén a listákban megjelenített elemek száma 10-re van korlátozva. Ez azt jelenti, hogy ha egy lista több mint 10 elemet tartalmaz, akkor a `Továbbiak betöltése` gomb segítségével további 10 elemet tudunk betölteni.
+On Neptun, the number of items displayed in lists is limited to 10. This means that if a list contains more than 10 items, the user must click the `Load more` button to load another 10 items.
 
-Ez a beállítás automatikusan kinyitja az összes listát, így minden elem egyszerre megjelenik.
+This setting automatically expands all lists, so every item is displayed at once.
 
-### Fájlletöltő
+### File downloader
 
-A Neptun általi fájl letöltés több sebből is vérzik. Mikor egy fájl letöltését kezdeményezzük, a Neptun nem ad semmilyen visszajelzést, hogy a letöltés elindult. Ezenkívűl, ha a letöltés ténylegesen elindult, az mind a háttérben történik, ezáltal a felhasználónak fogalma sincs, hogy az éppen hol tart.
+Downloading files via Neptun has several shortcomings. When a file download is initiated, Neptun does not provide any feedback that the download has started. Moreover, even if the download does start, it runs in the background, so the user has no idea how far along it is.
 
-A bővítmény a képernyő aljára helyez egy fájlletöltőt. Ennek a letöltőnek három fázisa van:
+The extension adds a file downloader at the bottom of the screen. This downloader has three state:
 
-**Összecsukott:**
+**Collapsed:**
 
 ![Collapsed](assets/docs_content_script_file_downloader_collapsed.png)
 
-**Félig nyitott:**
+**Half expanded:**
 
 ![HalfExpanded](assets/docs_content_script_file_downloader_half_expanded.png)
 
-**Teljesen nyitott:**
+**Fully expanded:**
 
-![Expanded](assets/docs_content_script_file_downloader_full_expanded.png)
+![Expanded](assets/docs_content_script_file_downloader_full_expanded_en.png)
 
-A `félig nyitott` fázis az `összecsukott` fázist helyettesíti mikor elindítunk el egy letöltés. Ilyenkor az éppen aktív letöltés jelenik meg. Ez azt eredményezi, hogy a letöltőt nem kell minden alkalommal megnyitni, hogy ha látni szeretnénk egy fájl, letöltési folyamatát.
+The `half expanded` state replaces the `collapsed` state when a download is started. In that case, the currently active download is shown. This means the downloader does not need to be opened each time we want to check a file's download progress.
 
-Mivel a letöltő a képernyő alján, középen helyezkedik el, ezért az ott korábban megjelenő letöltési műveleti elem a jobb oldalra kerül.
+Since the downloader is positioned at the bottom center of the screen, the previously displayed download action button is moved to the right.
 
-### Gyorsgombok
+### Shortcuts
 
-A gyorsgombok funkció a felhasználó által megadott hivatkozásokat listázza egy kinyíló ablakban a képernyő bal oldalán.
+The shortcuts feature displays a list of user-defined links in a pop-up window on the left side of the screen.
 
-![Shortcuts](assets/docs_content_script_shortcuts.png)
+![Shortcuts](assets/docs_content_script_shortcuts_en.png)
 
-A beállításoknál meg kell adni egy tetszőleges ikont, egy nevet és egy hivatkozást.
+In settings, you need to specify an icon of your choice, a name, and a link.
 
-![Shortcuts](assets/docs_popup_interface_shortcuts.png)
+![Shortcuts](assets/docs_popup_interface_shortcuts_en.png)
 
-A hivatkozás kétféleképpen adható meg:
+The link can be specified in two ways:
 
-- Abszolút forma: `neptun.EGYETEMKÓD.hu/hallgato/calendar` → elvisz a naptárhoz.
-- Relatív forma: `calendar` → elvisz a naptárhoz.
+- Absolute path: `neptun.UNIVERSITYID.hu/hallgato/calendar` → takes you to the calendar.
+- Relative path: `calendar` → takes you to the calendar.
 
 > [!CAUTION]
-> Ha abszolút formában adjuk meg a hivatkozást, ügyeljünk a cím pontosságára, mert a címgyökerek egyetemenként eltérnek.
+> If a link is specified using an absolute path, make sure the address is precise, as the root paths vary between universities.
 >
-> Például a `dokumentumtár` két különböző egyetemen:
+> For example, `document library` at two different universities:
 >
 > `https://neptun.uni-obuda.hu/ujhallgato/document-library`
 > `https://neptun.gde.hu/hallgato/document-library`
 >
-> Javasolt a relatív hivatkozás használata, mert ekkor a bővítmény mindig az aktuális címgyökér alapján dolgozik. Így ugyanazok a gyorsgombok más egyetemek Neptun platformján is működnek.
+> It is recommended to use relative paths, because the extension always uses the current root path. This ensures that the same shortcuts work across different universities.
 
-## Rendszer
+## System
 
-A rendszerbeállítások a Neptun szerverekkel történő kommunikáció megkönnyítésére szolgálnak.
+The system settings are designed to make communication with Neptun servers easier.
 
-![System](assets/docs_popup_system.png)
+![System](assets/docs_popup_system_en.png)
 
-### Végtelen munkamenet
+### Infinite session
 
-A Neptun meghatározott idő után megszakítja a felhasználók munkamenetét. Ez a funkció meghosszabbítja azt, határozatlan ideig.
+Neptun terminates users' sessions after a set period of time. This feature extends that period indefinitely.
 
 ![InfiniteSession](assets/docs_content_script_infinite_session.png)
 
-Ehhez a bővítménynek ugyanazokat a személyes adatokat kell továbbítania, amelyeket a felület alapértelmezetten is továbbít, amikor a munkamenetet aktivitás miatt meghosszabbítja.
+To do this, the extension needs to transmit the same personal data that the platform sends by default when it extends the session due to user activity.
 
-Adatvédelmi okokból ez a funkció csak akkor aktiválható, ha hozzájárulunk ahhoz, hogy a bővítmény továbbítsa ezeket az adatokat:
+For data protection reasons, however, this feature can only be enabled if you agree to allow the extension to transmit the following data:
 
-- ip cím
-- sütik
+- ip address
+- cookies
 - accessToken
-- user-agent (használt böngésző)
-- platform (használt operációs rendszer)
+- user-agent (browser used)
+- platform (operating system used)
 
-### Bejelentkezési adatok automatikus kitöltése
+### Auto-fill login credentials
 
-A bejelentkezési adatok automatikus kitöltéséhez három tényezőt kell megadni:
+To have your login credentials automatically filled in, you need to provide three pieces of information:
 
-- Belépési azonosító
-- Jelszó
-- Egyetem
+- Login name
+- Password
+- University
 
-![AutoLogin_Popup](assets/docs_popup_auto_login.png)
+![AutoLogin_Popup](assets/docs_popup_auto_login_en.png)
 
 > [!CAUTION]
-> A bejelentkezési adatok a böngészőben helyileg mentődnek el, titkosítás nélkül. Ezt a funkciót csak olyan számítógépen használjuk, amelyhez más nem tud hozzáférni.
+> Saved credentials are stored locally in the browser without encryption. This feature should only be used on a computer to which no one else has access.
 
-Ha elmentettük a bejelentkezési adatokat, akkor a bejelentkezési oldalon megjelenik az. Itt a gombra kattintás után a szükséges mezők kitöltődnek, majd a bővítmény automatikusan rákattint a bejelentkezés gombra.
+Once the login credentials have been saved, they appear on the login page. After clicking the button there, the required fields are filled in automatically, and the extension clicks the `Log in` button for you.
 
-![AutoLogin_ContentScript](assets/docs_content_script_auto_login.png)
+![AutoLogin_ContentScript](assets/docs_content_script_auto_login_en.png)
 
-### Információ
+### Info
 
-A bővítmény által támogatott egyetemek listáját itt lehet megtalálni.
+A list of the universities supported by the extension can be found here.
 
-![Info](assets/docs_popup_info.png)
+![Info](assets/docs_popup_info_en.png)
 
-Az egyetemek támogatásáról részletesebben [itt](UniSupport.md) lehet olvasni.
+You can read more about university support [here](Supported-Institutions).
 
-## Beállítások
+## Settings
 
-A bővítménnyel kapcsolatos beállításokat itt találjuk meg.
+The extension's settings can be found here.
 
-![Settings](assets/docs_popup_settings.png)
+![Settings](assets/docs_popup_settings_en.png)
 
-### Beállításokhoz tartozó tippek elrejtése
+### Hide hints for settings
 
-Ez a beállítás eltünteti a beállítások mellett megjelenő tippikonokat.
+This setting hides the hint icons that appear next to an option.
 
-### Hibanapló
+### Log file
 
-A bővítmény egy hibanaplóban (`log.txt`) tárolja a felmerülő hibákat. Ennek tartalmát törölhetjük vagy exportálhatjuk.
+The extension stores any errors that occur in a log file (`log.txt`). Its contents can be deleted or exported.

@@ -1,5 +1,3 @@
-# Supported institutions
-
 ## Institutions
 
 The extension currently supports 65 higher education institutions that use the new Neptun platform.
@@ -14,7 +12,7 @@ Among the currently supported higher education institutions:
 - Institutions recognized by Hungary come from the **Higher Education Information System** database, which you can find [here](https://firgraf.oh.gov.hu/tematikus-lista/magyar-felsooktatasi-intezmenyek).
 - Foreign institutions come from the Romanian **Ministry of Education and Research** database, which you can find [here](https://www.edu.ro/universitati_particulare_acreditate).
 
-> [!INFO]
+> [!NOTE]
 > If an institution uses the new Neptun platform but is not on the list of supported institutions, you can report it through an issue [here]().
 
 ## Structure
