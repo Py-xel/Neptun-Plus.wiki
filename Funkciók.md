@@ -57,7 +57,7 @@ A bővítmény a képernyő aljára helyez egy fájlletöltőt. Ennek a letölt�
 
 ![Expanded](assets/docs_content_script_file_downloader_full_expanded.png)
 
-A `félig nyitott` fázis az `összecsukott` fázist helyettesíti mikor elindítunk el egy letöltés. Ilyenkor az éppen aktív letöltés jelenik meg. Ez azt eredményezi, hogy a letöltőt nem kell minden alkalommal megnyitni, hogy ha látni szeretnénk egy fájl, letöltési folyamatát.
+A `félig nyitott` fázis az `összecsukott` fázist helyettesíti mikor elindítunk egy letöltés. Ilyenkor az éppen aktív letöltés jelenik meg. Ez azt eredményezi, hogy a letöltőt nem kell minden alkalommal megnyitni, hogy ha látni szeretnénk egy fájl, letöltési folyamatát.
 
 Mivel a letöltő a képernyő alján, középen helyezkedik el, ezért az ott korábban megjelenő letöltési műveleti elem a jobb oldalra kerül.
 
