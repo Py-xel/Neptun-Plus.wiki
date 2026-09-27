@@ -1,13 +1,13 @@
 ### [ HU ] - Dokumentáció
 
-- [Főoldal](Home.md)
+- [Főoldal](Home)
 - [Funkciók & Beállítások](Features.md)
 - [Támogatott Intézmények](UniSupport.md)
 - [Hozzájárulás](CONTRIBUTING.md)
 
 ### [ EN ] - Documentation
 
-- [Home](Home.md)
+- [Home](Home)
 - [Features & Settings](Features.en.md)
 - [Supported Institutions](UniSupport.md)
 - [Contributing](CONTRIBUTING.en.md)
