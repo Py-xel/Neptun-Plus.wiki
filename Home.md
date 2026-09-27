@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="140" alt="Logo" src="assets/Neptun_Logo_Plus.png">
+<img width="140" alt="Logo" src="./assets/Neptun_Plus_Logo.png">
 
 # Neptun Plus Wiki
 
