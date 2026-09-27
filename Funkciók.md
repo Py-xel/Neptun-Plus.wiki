@@ -1,5 +1,3 @@
-# Funkciók és beállítások
-
 > A **Neptun Plus** minden funkciójáról és beállításáról ezen az oldalon tudhatsz meg többet.
 
 > [!TIP]
