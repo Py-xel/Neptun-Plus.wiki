@@ -88,7 +88,7 @@ node src/scripts/check-universities.mjs --validate --json-output=true
 or
 
 ```bash
-node src/scripts/check-universities.mjs --target=https://neptun.egyetemkod.hu/hallgato/ --json-output=true
+node src/scripts/check-universities.mjs --target=https://neptun.institutionid.hu/student/ --json-output=true
 ```
 
 #### Server discovery
