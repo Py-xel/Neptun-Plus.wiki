@@ -49,10 +49,62 @@ Abban az esetben, ha egy egyetemnek több webszervere is van, akkor a `website` 
 }
 ```
 
-## Szerver validáció és felfedezés
+## Szerver hitelesítés és felfedezés
 
 Az intézmények webeszerver-címei folyamatosan változnak, mert nem minden intézmény használja még az új Neptun felületet. Előfordulhat az is, hogy egy intézmény nagyobb forgalom miatt új szervert indít, amelyet a bővítmény még nem fedezett fel.
 
-A validáció és a felfedezés célja ezeknek a szervercímeknek a feltérképezése és tárolása.
+A hitelesítés és a felfedezés célja ezeknek a szervercímeknek a feltérképezése és tárolása.
 
 A projekt a egy runner-t futtat a `Github Actions`-ön amely minden harmadik nap ellenőrzi a már tárolt szervereket, és azoknál az intézményeknél, ahol több webszerver is ismert, megpróbál újat felfedezni.
+
+Az ezért felelős script (`check-universities.mjs`) helyileg is futtatható **NodeJS** segítségével.
+
+> [!IMPORTANT]
+> A **`playwright chromium`** telepítése az első futtatás előtt szükséges.
+
+```bash
+npx playwright install chromium
+```
+
+#### Szerver hitelesítés
+
+```bash
+node src/scripts/check-universities.mjs
+```
+
+Lehetséges argumentumok (`--validate` vagy `--target` kötelező):
+
+- Minden ismert webszerver hitelesítése: `--validate`
+- Egyetlen webszerver hitelesítése: `--target=`
+- Eredmények JSON fájlba írása: `--json-output=true`
+  - Az elkészített fálj: `validate-results.json`
+
+Példa:
+
+```bash
+node src/scripts/check-universities.mjs --validate --json-output=true
+```
+
+vagy
+
+```bash
+node src/scripts/check-universities.mjs --target=https://neptun.egyetemkod.hu/hallgato/ --json-output=true
+```
+
+#### Szerver felfedezés
+
+```bash
+node src/scripts/check-universities.mjs
+```
+
+Lehetséges argumentumok (`--discover` kötelező):
+
+- Többszerveres egyetemek további felfedezése: `--discover`
+- Eredmények JSON fájlba írása: `--json-output=true`
+  - Az elkészített fálj: `discovery-results.json`
+
+Példa:
+
+```bash
+node src/scripts/check-universities.mjs --discover --json-output=true
+```
