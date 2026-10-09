@@ -66,7 +66,7 @@ Az ezért felelős script (`check-universities.mjs`) helyileg is futtatható **N
 npx playwright install chromium
 ```
 
-#### Szerver hitelesítés
+### Szerver hitelesítés
 
 ```bash
 node src/scripts/check-universities.mjs
@@ -91,7 +91,9 @@ vagy
 node src/scripts/check-universities.mjs --target=https://neptun.egyetemkod.hu/hallgato/ --json-output=true
 ```
 
-#### Szerver felfedezés
+---
+
+### Szerver felfedezés
 
 ```bash
 node src/scripts/check-universities.mjs

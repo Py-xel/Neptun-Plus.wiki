@@ -66,7 +66,7 @@ The script responsible for this (`check-universities.mjs`) can also be run local
 npx playwright install chromium
 ```
 
-#### Server validation
+### Server validation
 
 ```bash
 node src/scripts/check-universities.mjs
@@ -91,7 +91,9 @@ or
 node src/scripts/check-universities.mjs --target=https://neptun.institutionid.hu/student/ --json-output=true
 ```
 
-#### Server discovery
+---
+
+### Server discovery
 
 ```bash
 node src/scripts/check-universities.mjs
